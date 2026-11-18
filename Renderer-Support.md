@@ -8,13 +8,30 @@
 | `layers.text` | ✅ | ✅ | ✅ |
 | `layers.image` | ✅ | ✅ | ✅ |
 | `layers.svg` | ❌ | ✅ | ✅ |
+| `layers.sheet` | ✅ | ✅ | ✅ |
 | `layers.group` | ✅ | ✅ | ✅ |
 | `layers.parent_pivot` | ✅ | ✅ | ✅ |
 | `layers.visible_variants` | ✅ | ✅ | ✅ |
 | `layers.blend` | ✅ | ✅ | ✅ |
 | `layers.blur` | ✅ | ✅ | ✅ |
 | `layers.mask` | ✅ | ✅ | ✅ |
+| `layers.scale_x_y` | ✅ | ✅ | ✅ |
+| `layers.skew` | ✅ | ✅ | ✅ |
+| `layers.gradient` | ✅ | ✅ | ✅ |
+| `layers.stroke` | ✅ | ✅ | ✅ |
+| `layers.shadow_glow` | ✅ | ✅ | ✅ |
+| `layers.tint` | ✅ | ✅ | ✅ |
+| `layers.motion_blur` | ✅ | ✅ | ✅ |
+| `layers.trail` | ✅ | ✅ | ✅ |
+| `layers.use` | ✅ | ✅ | ✅ |
+| `text.fonts` | ✅ | ✅ | ✅ |
+| `text.typography` | ✅ | ✅ | ✅ |
+| `text.reveal` | ✅ | ✅ | ✅ |
 | `easings` | ✅ | ✅ | ✅ |
+| `easings.cubic-bezier` | ✅ | ✅ | ✅ |
+| `easings.spring-object` | ✅ | ✅ | ✅ |
+| `easings.auto` | ✅ | ✅ | ✅ |
+| `easings.per-property` | ✅ | ✅ | ✅ |
 | `camera.keyframes` | ✅ | ✅ | ✅ |
 | `camera.presets` | ✅ | ✅ | ✅ |
 | `camera.shake` | ✅ | ✅ | ✅ |
@@ -31,6 +48,11 @@
 | `captions.karaoke` | ✅ | ✅ | ✅ |
 | `captions.minimal` | ✅ | ✅ | ✅ |
 | `captions.animation` | ✅ | ✅ | ✅ |
+| `captions.layout` | ✅ | ✅ | ✅ |
+| `captions.palette-roles` | ✅ | ✅ | ✅ |
+| `captions.fade-rise` | ✅ | ✅ | ✅ |
+| `thumbnails.styles` | ✅ | ✅ | ✅ |
+| `thumbnails.variants` | ✅ | ✅ | ✅ |
 | `audio.master` | ✅ | ✅ | ✅ |
 | `audio.stems` | ✅ | ✅ | ✅ |
 | `audio.cross_cut` | ✅ | ✅ | ✅ |
@@ -41,8 +63,12 @@
 | `three.clip-blending` | ❌ | ✅ | ✅ |
 | `three.fov-keys` | ❌ | ✅ | ✅ |
 | `three.focus-pull` | ❌ | ✅ | ✅ |
+| `three.bloom` | ❌ | ✅ | ✅ |
+| `three.particles` | ❌ | ✅ | ✅ |
 | `alignment.words` | ✅ | ✅ | ✅ |
 | `visemes` | ✅ | ✅ | ✅ |
+| `review.still` | ✅ | ✅ | ✅ |
+| `review.contact-sheet` | ✅ | ✅ | ✅ |
 
 Python is the raster-2D path. SVG, Three.js and browser-only
 finishing are marked honestly rather than approximated.

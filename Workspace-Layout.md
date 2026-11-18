@@ -14,11 +14,13 @@ workspace/<channel>/
 │   ├── art/
 │   ├── audio/
 │   ├── scene-library/
+│   ├── rigs.json         # optional reusable 2D cast and props
 │   └── vfx/
 ├── episodes/
 │   └── <episode>/
 │       ├── episode.json
 │       └── assets/
+├── season.json          # optional batch plan
 ├── research/
 │   └── notes.md
 └── renders/
